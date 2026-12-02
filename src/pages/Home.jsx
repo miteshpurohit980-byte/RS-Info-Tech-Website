@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 
 import { Helmet } from "react-helmet-async";
 import {
@@ -171,7 +172,7 @@ function Home() {
         <meta property="og:site_name" content="R&S Info Tech" />
         <meta
           property="og:image"
-          content="https://infotech-rs.com/images/logo.png"
+          content="https://infotech-rs.com/images/og-image.png"
         />
 
         <meta name="twitter:card" content="summary_large_image" />
@@ -182,7 +183,7 @@ function Home() {
         />
         <meta
           name="twitter:image"
-          content="https://infotech-rs.com/images/logo.png"
+          content="https://infotech-rs.com/images/og-image.png"
         />
       </Helmet>
 
@@ -207,9 +208,9 @@ function Home() {
             </p>
 
             <div className="hero-buttons">
-              <a href="/services" className="primary-btn">
+              <Link to="/services" className="primary-btn">
                 Explore Our Services <ArrowRight size={18} />
-              </a>
+              </Link>
 
               <a href="tel:9935719755" className="secondary-btn">
                 <Phone size={18} /> Contact Us
@@ -280,6 +281,131 @@ function Home() {
         </div>
       </section>
 
+      {/* SMART AUTOMATION HIGHLIGHT SECTION */}
+      <section
+        className="automation-section"
+        style={{
+          padding: "90px 7%",
+          background: "linear-gradient(135deg, #06172b, #0c3156, #071b32)",
+          color: "#ffffff",
+          position: "relative",
+          overflow: "hidden",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "auto",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            flexWrap: "wrap",
+            gap: "45px",
+          }}
+        >
+          <div style={{ flex: "1 1 420px" }}>
+            <span
+              style={{
+                color: "#48c7ff",
+                fontWeight: 800,
+                letterSpacing: "3px",
+                fontSize: "13px",
+              }}
+            >
+              SMART AUTOMATION SOLUTIONS
+            </span>
+
+            <h2
+              style={{
+                fontSize: "clamp(36px, 5vw, 60px)",
+                lineHeight: 1.15,
+                margin: "22px 0",
+                fontWeight: 900,
+              }}
+            >
+              HOURS OF WORK
+              <br />
+              <span style={{ color: "#45c7ff" }}>→ MINUTES</span>
+            </h2>
+
+            <p
+              style={{
+                color: "#c5d7e9",
+                fontSize: "17px",
+                lineHeight: 1.8,
+                maxWidth: "560px",
+              }}
+            >
+              Turn repetitive business tasks into smarter workflows.
+              R&S Info Tech helps businesses save time, reduce manual
+              effort and improve productivity through intelligent
+              automation solutions.
+            </p>
+
+            <Link
+              to="/services#automation"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "10px",
+                marginTop: "25px",
+                padding: "15px 25px",
+                borderRadius: "8px",
+                background: "linear-gradient(135deg, #0b77d6, #0875c9)",
+                color: "#ffffff",
+                textDecoration: "none",
+                fontWeight: 800,
+                boxShadow: "0 10px 25px rgba(0,0,0,0.25)",
+              }}
+            >
+              Explore Automation <ArrowRight size={18} />
+            </Link>
+          </div>
+
+          <div
+            style={{
+              flex: "1 1 350px",
+              display: "grid",
+              gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+              gap: "16px",
+            }}
+          >
+            {[
+              { icon: Zap, title: "Faster Operations", text: "Complete tasks in less time." },
+              { icon: Settings, title: "Smart Workflows", text: "Automate repetitive processes." },
+              { icon: TrendingUp, title: "Better Productivity", text: "Focus on important work." },
+              { icon: CheckCircle, title: "Fewer Manual Tasks", text: "Simplify everyday operations." },
+            ].map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <div
+                  key={item.title}
+                  style={{
+                    padding: "25px 18px",
+                    minHeight: "145px",
+                    borderRadius: "16px",
+                    background: "rgba(255,255,255,0.07)",
+                    border: "1px solid rgba(110,200,255,0.25)",
+                    boxShadow: "0 12px 30px rgba(0,0,0,0.18)",
+                    backdropFilter: "blur(10px)",
+                  }}
+                >
+                  <Icon size={29} color="#48c7ff" />
+                  <h3 style={{ fontSize: "17px", margin: "15px 0 8px" }}>
+                    {item.title}
+                  </h3>
+                  <p style={{ color: "#b9cde0", fontSize: "13px", lineHeight: 1.6, margin: 0 }}>
+                    {item.text}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+    
       {/* SERVICES SECTION */}
       <section className="services-section">
         <div className="services-container">
@@ -322,133 +448,9 @@ function Home() {
           </div>
 
           <div className="services-bottom">
-            <a href="/services" className="all-services-btn">
+            <Link to="/services" className="all-services-btn">
               View All Services <ArrowRight size={18} />
-            </a>
-          </div>
-        </div>
-      </section>
-
-    
-      {/* SMART AUTOMATION HIGHLIGHT SECTION */}
-      <section
-        style={{
-          padding: "90px 7%",
-          background: "linear-gradient(135deg, #06172b, #0c3156, #071b32)",
-          color: "#ffffff",
-          position: "relative",
-          overflow: "hidden",
-        }}
-      >
-        <div
-          style={{
-            maxWidth: "1200px",
-            margin: "auto",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            flexWrap: "wrap",
-            gap: "45px",
-          }}
-        >
-          <div style={{ flex: "1 1 420px" }}>
-            <span
-              style={{
-                color: "#48c7ff",
-                fontWeight: 800,
-                letterSpacing: "3px",
-                fontSize: "13px",
-              }}
-            >
-              SMART AUTOMATION SOLUTIONS
-            </span>
-
-            <h2
-              style={{
-                fontSize: "clamp(36px, 5vw,  sixtypx)".replace("sixty", "60"),
-                lineHeight: 1.15,
-                margin: "22px 0",
-                fontWeight: 900,
-              }}
-            >
-              HOURS OF WORK
-              <br />
-              <span style={{ color: "#45c7ff" }}>→ MINUTES</span>
-            </h2>
-
-            <p
-              style={{
-                color: "#c5d7e9",
-                fontSize: "17px",
-                lineHeight: 1.8,
-                maxWidth: "560px",
-              }}
-            >
-              Turn repetitive business tasks into smarter workflows.
-              R&S Info Tech helps businesses save time, reduce manual
-              effort and improve productivity through intelligent
-              automation solutions.
-            </p>
-
-            <a
-              href="/services#automation"
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "10px",
-                marginTop: "25px",
-                padding: "15px 25px",
-                borderRadius: "8px",
-                background: "linear-gradient(135deg, #38bdf8, #0875c9)",
-                color: "#ffffff",
-                textDecoration: "none",
-                fontWeight: 800,
-                boxShadow: "0 10px 25px rgba(0,0,0,0.25)",
-              }}
-            >
-              Explore Automation <ArrowRight size={18} />
-            </a>
-          </div>
-
-          <div
-            style={{
-              flex: "1 1 350px",
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(145px, 1fr))",
-              gap: "16px",
-            }}
-          >
-            {[
-              { icon: Zap, title: "Faster Operations", text: "Complete tasks in less time." },
-              { icon: Settings, title: "Smart Workflows", text: "Automate repetitive processes." },
-              { icon: TrendingUp, title: "Better Productivity", text: "Focus on important work." },
-              { icon: CheckCircle, title: "Fewer Manual Tasks", text: "Simplify everyday operations." },
-            ].map((item) => {
-              const Icon = item.icon;
-
-              return (
-                <div
-                  key={item.title}
-                  style={{
-                    padding: "25px 18px",
-                    minHeight: "145px",
-                    borderRadius: "16px",
-                    background: "rgba(255,255,255,0.07)",
-                    border: "1px solid rgba(110,200,255,0.25)",
-                    boxShadow: "0 12px 30px rgba(0,0,0,0.18)",
-                    backdropFilter: "blur(10px)",
-                  }}
-                >
-                  <Icon size={29} color="#48c7ff" />
-                  <h3 style={{ fontSize: "17px", margin: "15px 0 8px" }}>
-                    {item.title}
-                  </h3>
-                  <p style={{ color: "#b9cde0", fontSize: "13px", lineHeight: 1.6, margin: 0 }}>
-                    {item.text}
-                  </p>
-                </div>
-              );
-            })}
+            </Link>
           </div>
         </div>
       </section>
@@ -502,9 +504,9 @@ function Home() {
               </span>
             </div>
 
-            <a href="/about" className="home-about-btn">
+            <Link to="/about" className="home-about-btn">
               Discover Our Company <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -528,9 +530,9 @@ function Home() {
               efficiently.
             </p>
 
-            <a href="/contact" className="why-button">
+            <Link to="/contact" className="why-button">
               Let's Work Together <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
 
           <div className="why-grid">
@@ -584,9 +586,9 @@ function Home() {
 
           <div className="industries-bottom">
             <p>Looking for solutions for your business?</p>
-            <a href="/industries" className="industry-contact-btn">
+            <Link to="/industries" className="industry-contact-btn">
               Explore Industries <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -605,9 +607,9 @@ function Home() {
               different operational needs, from growing businesses
               to established industrial units.
             </p>
-            <a href="/contact" className="who-serve-btn">
+            <Link to="/contact" className="who-serve-btn">
               Discuss Your Requirements <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
 
           <div className="audience-list">
@@ -668,9 +670,9 @@ function Home() {
             </p>
           </div>
 
-          <a href="/contact" className="home-contact-btn">
+          <Link to="/contact" className="home-contact-btn">
             Get in Touch <ArrowUpRight size={18} />
-          </a>
+          </Link>
         </div>
       </section>
     </main>

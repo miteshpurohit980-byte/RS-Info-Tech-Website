@@ -131,7 +131,7 @@ function Industries() {
   <meta property="og:site_name" content="R&S Info Tech" />
   <meta
     property="og:image"
-    content="https://infotech-rs.com/images/logo.png"
+    content="https://infotech-rs.com/images/og-image.png"
   />
 
   <meta name="twitter:card" content="summary_large_image" />
@@ -145,7 +145,7 @@ function Industries() {
   />
   <meta
     name="twitter:image"
-    content="https://infotech-rs.com/images/logo.png"
+    content="https://infotech-rs.com/images/og-image.png"
   />
 </Helmet>
 

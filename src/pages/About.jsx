@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import {
   Monitor,
@@ -65,7 +66,7 @@ function About() {
   />
   <meta property="og:url" content="https://infotech-rs.com/about" />
   <meta property="og:site_name" content="R&S Info Tech" />
-  <meta property="og:image" content="https://infotech-rs.com/images/logo.png" />
+  <meta property="og:image" content="https://infotech-rs.com/images/og-image.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="About R&S Info Tech" />
@@ -73,7 +74,7 @@ function About() {
     name="twitter:description"
     content="Your trusted partner for technology and business automation."
   />
-  <meta name="twitter:image" content="https://infotech-rs.com/images/logo.png" />
+  <meta name="twitter:image" content="https://infotech-rs.com/images/og-image.png" />
 </Helmet>
 
       {/* ABOUT HERO */}
@@ -93,9 +94,9 @@ function About() {
             and more efficient business operations.
           </p>
 
-          <a href="/contact" className="about-hero-btn">
+          <Link to="/contact" className="about-hero-btn">
             Connect With Us <ArrowRight size={18} />
-          </a>
+          </Link>
         </div>
       </section>
 
@@ -250,9 +251,9 @@ function About() {
             </p>
           </div>
 
-          <a href="/contact" className="about-cta-btn">
+          <Link to="/contact" className="about-cta-btn">
             Contact Us <ArrowRight size={18} />
-          </a>
+          </Link>
         </div>
       </section>
 

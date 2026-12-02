@@ -116,7 +116,7 @@
   background: #1765c1;
   color: white;
   border-radius: 6px;
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
 }
 
 .nav-links .nav-contact:hover {
@@ -236,7 +236,7 @@
   background: #ffffff;
   border: 1px solid #b8c9df;
   border-radius: 13px;
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
   position: relative;
   overflow: hidden;
 }
@@ -512,7 +512,7 @@
   border: 1px solid #e5edf7;
   border-radius: 12px;
   position: relative;
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
 }
 
 .industry-card:hover {
@@ -2705,7 +2705,7 @@
   text-decoration: none;
   font-size: 14px;
   font-weight: 700;
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
 }
 
 .primary-btn {
@@ -4375,7 +4375,7 @@ section {
     0 14px 30px rgba(0, 100, 255, 0.35),
     inset 0 1px 1px rgba(255, 255, 255, 0.35);
 
-  transition: all 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
   transform: translateZ(50px);
 }
 
@@ -7726,7 +7726,7 @@ section {
   font-size: 14px;
   font-weight: 750;
   box-shadow: 0 12px 30px rgba(0,0,0,0.25);
-  transition: all 0.35s ease;
+  transition: transform 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
 }
 
 .industries-page .industries-hero-btn:hover {
@@ -8763,7 +8763,7 @@ section {
   box-shadow:
     0 9px 0 #b7d0eb,
     0 22px 40px rgba(13, 54, 100, 0.16) !important;
-  transition: all 0.35s ease;
+  transition: transform 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
 }
 
 .contact-address-card::before {

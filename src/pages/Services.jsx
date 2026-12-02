@@ -137,7 +137,7 @@ function Services() {
   />
   <meta property="og:url" content="https://infotech-rs.com/services" />
   <meta property="og:site_name" content="R&S Info Tech" />
-  <meta property="og:image" content="https://infotech-rs.com/images/logo.png" />
+  <meta property="og:image" content="https://infotech-rs.com/images/og-image.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="IT Services | R&S Info Tech" />
@@ -145,7 +145,7 @@ function Services() {
     name="twitter:description"
     content="IT support, software development, staffing and business automation solutions."
   />
-  <meta name="twitter:image" content="https://infotech-rs.com/images/logo.png" />
+  <meta name="twitter:image" content="https://infotech-rs.com/images/og-image.png" />
 </Helmet>
 
      

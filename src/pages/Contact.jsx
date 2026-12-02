@@ -80,7 +80,7 @@ function Contact() {
   <meta property="og:site_name" content="R&S Info Tech" />
   <meta
     property="og:image"
-    content="https://infotech-rs.com/images/logo.png"
+    content="https://infotech-rs.com/images/og-image.png"
   />
 
   <meta name="twitter:card" content="summary_large_image" />
@@ -94,7 +94,7 @@ function Contact() {
   />
   <meta
     name="twitter:image"
-    content="https://infotech-rs.com/images/logo.png"
+    content="https://infotech-rs.com/images/og-image.png"
   />
 </Helmet>
 
@@ -189,6 +189,7 @@ function Contact() {
                   <label htmlFor="contact-name">Your Name *</label>
                   <input
                     id="contact-name"
+                    autoComplete="name"
                     type="text"
                     name="name"
                     placeholder="Enter your name"
@@ -202,6 +203,7 @@ function Contact() {
                   <label htmlFor="contact-email">Email Address *</label>
                   <input
                     id="contact-email"
+                    autoComplete="email"
                     type="email"
                     name="email"
                     placeholder="Enter your email"
@@ -217,6 +219,8 @@ function Contact() {
                   <label htmlFor="contact-phone">Phone Number *</label>
                   <input
                     id="contact-phone"
+                    autoComplete="tel"
+                    inputMode="tel"
                     type="tel"
                     name="phone"
                     placeholder="Enter your phone number"

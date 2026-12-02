@@ -2,6 +2,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { HelmetProvider } from "react-helmet-async";
+import "@fontsource-variable/inter";
 import App from "./App.jsx";
 import "./index.css";
 

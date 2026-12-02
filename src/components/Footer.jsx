@@ -1,11 +1,8 @@
 
 import { Link } from "react-router-dom";
-import {
-  MapPin,
-  Phone,
-  Mail,
-  ArrowUpRight,
-} from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
+
+const YEAR = new Date().getFullYear();
 
 function Footer() {
   return (
@@ -27,12 +24,6 @@ function Footer() {
             development and business automation solutions.
           </p>
 
-          <a href="https://infotech-rs.com"
-             target="_blank"
-             rel="noreferrer"
-             className="footer-website">
-            Visit Our Website <ArrowUpRight size={15} />
-          </a>
         </div>
 
         <div className="footer-links">
@@ -80,7 +71,7 @@ function Footer() {
 
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} R&S Info Tech.
+          © {YEAR} R&S Info Tech.
           All Rights Reserved.
         </p>
         <p>Smart Automation for Smarter Tomorrow</p>
